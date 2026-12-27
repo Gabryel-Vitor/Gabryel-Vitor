@@ -31,7 +31,7 @@ I'm a Software Engineering student who likes turning ideas into working projects
 ### 📫 Reach me
 
 - ✉️ gabryelvitor157@gmail.com
-- 🌐 [gv-d-interactive.vercel.app](https://gv-d-interactive.vercel.app/)
+- 🌐 [gabryel-vitor.vercel.app](https://gabryel-vitor.app/)
 - 📷 [@gabryel_vtd](https://www.instagram.com/gabryel_vtd)
 
 ---
