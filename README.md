@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gv-d-interactive.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://gabryel-vitor.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
   <a href="mailto:gabryelvitor157@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://www.instagram.com/gabryel_vtd"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
 </p>
@@ -31,7 +31,7 @@ I'm a Software Engineering student who likes turning ideas into working projects
 ### 📫 Reach me
 
 - ✉️ gabryelvitor157@gmail.com
-- 🌐 [gabryel-vitor.vercel.app](https://gabryel-vitor.app/)
+- 🌐 [gabryel-vitor.vercel.app/](https://gabryel-vitor.vercel.app/)
 - 📷 [@gabryel_vtd](https://www.instagram.com/gabryel_vtd)
 
 ---
